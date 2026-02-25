@@ -1,0 +1,33 @@
+/* 
+Logical and-> every condition should be true
+Logical or-> either of the condition can be true to answer to be true
+*/
+
+
+/* (1)To check person eligibility for voting using loical and*/
+#include <iostream>
+int main() {
+    int m=19;
+    bool indian=true;
+    if(m>=18&& indian)
+    std::cout <<("Eligible");
+    return 0;
+}
+
+/*(2) To check person eligibility for examination using loical or*/
+#include <iostream>
+int main() {
+    int marks=90;
+    int  attendance=85;
+    if(marks >65|| attendance >75)
+    std::cout <<("Eligible");
+    return 0;
+}
+/*(3) To check person eligibility for examination using loical not*/
+#include <iostream>
+int main() {
+    int  attendance=85;
+    if( attendance !=75)
+    std::cout <<("Eligible");
+    return 0;
+}
